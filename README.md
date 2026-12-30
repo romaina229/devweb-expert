@@ -15,7 +15,8 @@ Les travaux sont classés par semaine afin de faciliter leur consultation et leu
 | `semaine-1/` | Activités et livrables de la première semaine. |
 | `semaine-2/` | Activités et livrables de la deuxième semaine. |
 | `semaine-3/` | Activités et livrables de la troisième semaine. |
-| `semaine-4/` | À compléter au fil de la formation. |
+| `semaine-4/` | Activités et livrables de la quatrième semaine. |
+| `semaine-5/` | À compléter au fil de la formation. |
 
 ## Semaine 3 — Conteneurisation et livraison continue
 
@@ -37,6 +38,29 @@ Les travaux réalisés comprennent notamment :
 
 **Livrable :** `semaine-3/docker-tp-php/`
 
+## Semaine 4 — Passer à l’échelle : Kubernetes et Infrastructure as Code
+
+**Thème :** Orchestrer une application conteneurisée et décrire son infrastructure sous forme de code.
+
+Cette activité porte sur le déploiement et l'exploitation d'un serveur Nginx sur un cluster Kubernetes local (Minikube, driver Docker) sous Windows, puis sur son automatisation avec Helm et la gestion de ressources avec Terraform.
+
+Les travaux réalisés comprennent notamment :
+
+- Installation de Minikube, Helm et Terraform, et vérification de `kubectl`.
+- Création et diagnostic d'un cluster local.
+- Déploiement déclaratif avec un Namespace, un Deployment et un Service.
+- Configuration des ressources (`requests`, `limits`) et des sondes (`readinessProbe`, `livenessProbe`).
+- Accès à l'application par `port-forward`.
+- Mise à l'échelle et observation du self-healing.
+- Rolling update et rollback.
+- Diagnostic d'une panne d'image avec `get`, `describe`, `logs` et les événements.
+- Consultation des métriques et du Dashboard Kubernetes.
+- Déploiement, mise à jour et rollback d'une release Helm.
+- Création et destruction d'un namespace avec Terraform.
+- Rédaction d'un runbook de dépannage et constitution des preuves de réalisation.
+
+**Livrable :** `semaine-4/activite-s4/`
+
 ## Objectifs du dépôt
 
 - Centraliser les travaux de la formation.
@@ -51,6 +75,8 @@ Les technologies et outils utilisés évoluent selon les activités de la format
 
 - Git et GitHub
 - Docker et Docker Compose
+- Kubernetes, Minikube et kubectl
+- Helm et Terraform
 - PHP et Apache
 - PowerShell
 - Les outils de développement web et DevOps
