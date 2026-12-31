@@ -1,8 +1,8 @@
 # Activité n°4 : Orchestration et Infrastructure as Code
 
-**Cours DevOps** Semaine 4 — Passer à l’échelle : Kubernetes et Infrastructure as Code 
-**Auteur** : Romain A. 
-**Tuteur** : Chafik Aloulou, Ph.D
+| Cours DevOps | Auteur | Tuteur |
+|---|---|---|
+| **Semaine 4 — Passer à l’échelle** : Kubernetes et Infrastructure as Code | Romain A. | Chafik Aloulou, Ph.D |
 
 ## 1. Objectif
 
