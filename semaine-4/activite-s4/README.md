@@ -147,8 +147,8 @@ minikube stop
 | C_A10a_panne.png, C_A10b_reparation.png | Panne contrôlée et réparation |
 | C3a_workloads.png, C3b_services.png, C3c_metriques.png | Dashboard et métriques |
 | C_A12_helm.png | Release et historique Helm |
-| C_A13a_plan.png, C_A13b_apply.png | Plan et application Terraform |
-| C_A14a_plan_destroy.png, C_A14b_destroy.png | Destruction Terraform |
+| C_A13a_plan_C_A13b_apply.png | Plan et application Terraform |
+| C_A14a_plan_destroy_C_A14b_destroy.png | Destruction Terraform |
 | C_A15_nettoyage.png | Nettoyage des ressources |
 
 ## 6. Runbook (dépannage)
